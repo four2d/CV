@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Peter Dent
+N:Dent;Peter;;;
+NICKNAME:Pete
+EMAIL;TYPE=INTERNET;TYPE=HOME:dent.pete@gmail.com
+TEL;TYPE=CELL:+44 7854 046904
+ADR;TYPE=HOME:;;126 Foxholes Road;Poole;;BH15 3BNE;
+URL;TYPE=WORK:www.designf2.com
+END:VCARD
